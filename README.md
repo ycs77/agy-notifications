@@ -25,7 +25,6 @@ agy plugin install https://github.com/ycs77/agy-notifications/tree/main/plugins/
 - [Claude Code 提示音合集](https://github.com/ycs77/claude-code-notifications)
 - [Codex 提示音合集](https://github.com/ycs77/codex-notifications)
 - [OMP 提示音合集](https://github.com/ycs77/omp-notifications)
-- [Antigravity 提示音合集](https://github.com/ycs77/agy-notifications)
 
 ## 作者
 
